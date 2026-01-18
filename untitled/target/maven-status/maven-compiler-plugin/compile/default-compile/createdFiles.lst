@@ -1,0 +1,16 @@
+org\example\entity\Rental.class
+org\example\entity\FilmText.class
+org\example\entity\Actor.class
+org\example\entity\Customer.class
+org\example\entity\Staff.class
+org\example\entity\Country.class
+org\example\entity\CustomerService.class
+org\example\entity\Film.class
+org\example\entity\Payment.class
+org\example\entity\Category.class
+org\example\entity\Address.class
+org\example\entity\Language.class
+org\example\entity\City.class
+org\example\MainApp.class
+org\example\entity\Store.class
+org\example\entity\Inventory.class
